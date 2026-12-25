@@ -13,14 +13,20 @@ This repository documents my hands-on journey learning AI and AI engineering. It
 
 ```text
 ai-engineer/
-├── week1/
-│   └── day1/
-│       ├── hello_llm.py
-│       └── README.md
-├── pyproject.toml
-├── uv.lock
-└── README.md
+├── pyproject.toml        # Shared project configuration
+├── uv.lock               # Shared dependency lockfile
+├── README.md
+└── week1/
+    ├── day1/
+    │   ├── hello_llm.py
+    │   └── README.md     # Day 1 notes
+    └── day2/
+        ├── __init__.py
+        ├── day2.py
+        └── README.md     # Day 2 notes
 ```
+
+Project setup and dependencies are shared from the repository root. Each day folder contains that day's code and notes; it does not need its own `pyproject.toml`.
 
 ## Tech Stack
 
