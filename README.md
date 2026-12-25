@@ -54,4 +54,4 @@ This journey is focused on building practical AI engineering skills, including:
 
 **Manmoy Mondal**
 
-Building skills one project at a time as part of an AI engineering learning journey.
+

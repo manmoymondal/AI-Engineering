@@ -10,8 +10,8 @@ if not my_api_key:
     raise ValueError("API key kaha hai bhai")
 
 client=Groq(api_key=my_api_key)
-
 model = "openai/gpt-oss-120b"
+
 role="user"
 prompt="Do you know Padho with Pratyush"
 # message me role and content
@@ -19,7 +19,6 @@ message={
     "role": role,
     "content": prompt
 }
-
 messages=[message]
 
 response=client.chat.completions.create(model=model, messages=messages)
