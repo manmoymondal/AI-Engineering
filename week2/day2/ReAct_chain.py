@@ -91,7 +91,7 @@ def run_agent(question):
         print("------------------")
 
         response = client.chat.completions.create(
-            model = "openai/gpt-oss-120b",
+            model = model,
             messages=messages,
             temperature=0
         )
